@@ -1,3 +1,4 @@
+## voenkomat
 age = int (input('введите возраст призывника: '))
 hight = int (input ("введите рост призывника "))
 learn = input ("призывник обучается? ")
